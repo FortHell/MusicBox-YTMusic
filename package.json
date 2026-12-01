@@ -1,6 +1,6 @@
 {
   "name": "musicbox",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "main": "main.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -13,8 +13,13 @@
   "description": "A lightweight Electron app for YouTube Music with QoL fixes.",
   "homepage": "https://github.com/FortHell/MusicBox-YTMusic/",
   "devDependencies": {
-    "electron": "^44.5.1",
-    "electron-builder": "^26.15.3"
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0"
+  },
+  "overrides": {
+    "tar": "^7.5.21",
+    "builder-util-runtime": "^9.7.0",
+    "minimatch": "^11.0.8"
   },
   "build": {
     "appId": "com.forthell.musicbox",
