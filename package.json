@@ -1,6 +1,6 @@
 {
   "name": "musicbox",
-  "version": "1.4.3",
+  "version": "1.4.4",
   "main": "main.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -17,7 +17,7 @@
     "electron-builder": "^26.18.0"
   },
   "overrides": {
-    "tar": "^7.5.21",
+    "tar": "^8.0.2",
     "builder-util-runtime": "^9.7.0",
     "minimatch": "^11.0.8"
   },
